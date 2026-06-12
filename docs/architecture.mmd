@@ -1,0 +1,25 @@
+﻿flowchart LR
+  Mobile[Mobile H5] -->|POST /task/create| Gateway[API Gateway / Node Server]
+  Admin[Admin Console] -->|GET /task/list /task/stats| Gateway
+  Gateway --> Router[Intent Router]
+  Router --> TaskService[Task Service]
+  TaskService --> StateMachine[Task State Machine]
+  TaskService --> MySQL[(MySQL task / task_log)]
+  TaskService --> JsonStore[(Demo JSON Store)]
+  TaskService -->|WebSocket /ws task.update| Mobile
+  TaskService -->|WebSocket /ws stats.update| Admin
+  AgentService[Agent Service / Pull API] --> TaskService
+  WindowsAgent[Windows Agent] -->|GET /task/pull every 2s| AgentService
+  WindowsAgent -->|POST /task/report logs/status| TaskService
+  TaskService -->|AGENT_OFFLINE detection| Admin
+  WindowsAgent --> Browser[Browser]
+  WindowsAgent --> Tencent[Tencent Meeting]
+
+  subgraph StatusFlow[Task status flow]
+    CREATED --> QUEUED --> RUNNING --> SUCCESS
+    RUNNING --> FAILED
+    RUNNING --> AGENT_OFFLINE
+  end
+
+  StateMachine -.writes.-> StatusFlow
+  WindowsAgent -.execution logs.-> MySQL

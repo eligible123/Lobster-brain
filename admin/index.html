@@ -1,0 +1,126 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>任务后台</title>
+  <style>
+    :root { --ink:#1f2937; --muted:#697386; --line:#dbe2ea; --panel:#fff; --bg:#f5f7fa; --blue:#2563eb; --green:#0f9f6e; --red:#dc2626; --amber:#b7791f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Segoe UI","Microsoft YaHei",sans-serif; }
+    .layout { display:grid; grid-template-columns:220px 1fr; min-height:100vh; }
+    aside { background:#111827; color:white; padding:18px 14px; }
+    h1 { font-size:18px; margin:0 0 18px; letter-spacing:0; }
+    nav { display:grid; gap:8px; }
+    nav button { border:0; border-radius:8px; padding:11px 12px; color:#cbd5e1; background:transparent; text-align:left; cursor:pointer; font:inherit; }
+    nav button.active { background:#263244; color:white; }
+    main { padding:18px; min-width:0; }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+    h2 { font-size:20px; margin:0; letter-spacing:0; }
+    .socket { color:var(--muted); font-size:13px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px; margin-bottom:14px; box-shadow:0 8px 20px rgba(20,32,55,.05); }
+    .grid { display:grid; grid-template-columns:repeat(5,minmax(120px,1fr)); gap:12px; }
+    .metric { background:#fbfdff; border:1px solid var(--line); border-radius:8px; padding:12px; }
+    .metric .label { color:var(--muted); font-size:13px; }
+    .metric .value { margin-top:8px; font-weight:800; font-size:24px; }
+    table { width:100%; border-collapse:collapse; table-layout:fixed; }
+    th,td { border-bottom:1px solid #edf1f5; padding:10px 8px; text-align:left; font-size:13px; vertical-align:top; word-break:break-word; }
+    th { color:var(--muted); font-weight:700; background:#fbfdff; }
+    tbody tr { cursor:pointer; }
+    tbody tr:hover { background:#f8fafc; }
+    .badge { display:inline-flex; min-width:76px; justify-content:center; border-radius:999px; padding:3px 8px; font-size:12px; font-weight:800; background:#eef2f7; }
+    .QUEUED,.CREATED { color:var(--amber); background:#fff7ed; }
+    .RUNNING { color:var(--blue); background:#eff6ff; }
+    .SUCCESS,.ONLINE { color:var(--green); background:#ecfdf5; }
+    .FAILED,.AGENT_OFFLINE,.OFFLINE { color:var(--red); background:#fef2f2; }
+    .views > section { display:none; }
+    .views > section.active { display:block; }
+    .detail { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .kv { display:grid; grid-template-columns:100px 1fr; gap:8px; padding:7px 0; border-bottom:1px solid #edf1f5; font-size:13px; }
+    .kv span:first-child { color:var(--muted); }
+    .timeline { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+    .timeline li { border-left:3px solid #9fb3c8; padding-left:10px; font-size:13px; line-height:1.45; }
+    .timeline time { display:block; color:var(--muted); font-size:12px; margin-top:3px; }
+    .charts { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .chart { height:260px; border:1px solid var(--line); border-radius:8px; background:#fbfdff; }
+    .toolbar { display:flex; justify-content:flex-end; margin-bottom:8px; }
+    .refresh { border:1px solid var(--line); background:white; border-radius:8px; padding:8px 10px; cursor:pointer; }
+    @media (max-width:900px) { .layout { grid-template-columns:1fr; } aside { position:sticky; top:0; z-index:2; } nav { grid-template-columns:repeat(3,1fr); } nav button { text-align:center; } .grid { grid-template-columns:repeat(2,1fr); } .detail,.charts { grid-template-columns:1fr; } main { padding:12px; } }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside><h1>任务后台</h1><nav><button class="active" data-view="tasks">任务列表</button><button data-view="detail">任务详情</button><button data-view="dashboard">运营看板</button></nav></aside>
+    <main>
+      <div class="top"><h2 id="pageTitle">任务列表</h2><span class="socket" id="socketState">连接中</span></div>
+      <div class="views">
+        <section class="active" id="tasks">
+          <div class="panel toolbar"><button class="refresh" id="refreshBtn">刷新</button></div>
+          <div class="panel"><table><thead><tr><th>任务ID</th><th>任务内容</th><th>任务类型</th><th>状态</th><th>创建时间</th><th>耗时</th><th>执行机器</th></tr></thead><tbody id="taskRows"></tbody></table></div>
+        </section>
+        <section id="detail"><div class="detail"><div class="panel" id="taskInfo"></div><div class="panel"><h2 style="font-size:16px;margin-bottom:12px">完整执行链路</h2><ul class="timeline" id="taskLogs"></ul></div></div></section>
+        <section id="dashboard">
+          <div class="grid" id="metrics"></div>
+          <div class="charts"><div class="panel"><h2 style="font-size:16px;margin-bottom:12px">任务类型分布</h2><div class="chart" id="typeChart"></div></div><div class="panel"><h2 style="font-size:16px;margin-bottom:12px">结果占比</h2><div class="chart" id="statusChart"></div></div></div>
+          <div class="panel"><h2 style="font-size:16px;margin-bottom:12px">执行节点</h2><table><thead><tr><th>Agent</th><th>机器</th><th>状态</th><th>最后心跳</th></tr></thead><tbody id="agentRows"></tbody></table></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="/admin/echarts-lite.js"></script>
+  <script>
+    const $ = id => document.getElementById(id);
+    let selectedTaskId = '';
+    let typeChart;
+    let statusChart;
+    const titles = { tasks:'任务列表', detail:'任务详情', dashboard:'运营看板' };
+    function time(value) { return value ? new Date(value).toLocaleString() : '-'; }
+    function ms(value) { return value == null ? '-' : `${(value / 1000).toFixed(1)}s`; }
+    function badge(status) { return `<span class="badge ${status}">${status}</span>`; }
+    function esc(value) { return String(value == null ? '' : value).replace(/[&<>"]/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[ch])); }
+    function switchView(name) {
+      document.querySelectorAll('nav button').forEach(btn => btn.classList.toggle('active', btn.dataset.view === name));
+      document.querySelectorAll('.views > section').forEach(sec => sec.classList.toggle('active', sec.id === name));
+      $('pageTitle').textContent = titles[name];
+      if (name === 'dashboard') loadStats();
+      if (name === 'detail' && selectedTaskId) loadDetail(selectedTaskId);
+    }
+    async function loadTasks() {
+      const data = await fetch('/task/list').then(res => res.json());
+      $('taskRows').innerHTML = data.tasks.map(task => `<tr data-id="${task.taskId}"><td>${task.taskId}</td><td>${esc(task.content)}</td><td>${task.taskType}</td><td>${badge(task.status)}</td><td>${time(task.createTime)}</td><td>${ms(task.durationMs)}</td><td>${esc(task.machineName || '-')}</td></tr>`).join('') || '<tr><td colspan="7">暂无任务</td></tr>';
+      document.querySelectorAll('#taskRows tr[data-id]').forEach(row => row.addEventListener('click', () => { selectedTaskId = row.dataset.id; switchView('detail'); }));
+      if (!selectedTaskId && data.tasks[0]) selectedTaskId = data.tasks[0].taskId;
+    }
+    async function loadDetail(taskId) {
+      if (!taskId) { $('taskInfo').innerHTML = '暂无任务'; $('taskLogs').innerHTML = ''; return; }
+      const data = await fetch(`/task/${encodeURIComponent(taskId)}`).then(res => res.json());
+      const task = data.task;
+      $('taskInfo').innerHTML = `<div class="kv"><span>任务ID</span><span>${task.taskId}</span></div><div class="kv"><span>内容</span><span>${esc(task.content)}</span></div><div class="kv"><span>类型</span><span>${task.taskType}</span></div><div class="kv"><span>状态</span><span>${badge(task.status)}</span></div><div class="kv"><span>当前步骤</span><span>${esc(task.currentStep || '-')}</span></div><div class="kv"><span>执行机器</span><span>${esc(task.machineName || '-')}</span></div><div class="kv"><span>错误码</span><span>${esc(task.errorCode || '-')}</span></div><div class="kv"><span>结果</span><span>${esc(task.result ? JSON.stringify(task.result) : '-')}</span></div>`;
+      $('taskLogs').innerHTML = (data.logs || []).map(log => `<li><strong>${log.event}</strong>：${esc(log.detail || '')}<time>${time(log.createTime)}${log.errorCode ? ' · ' + log.errorCode : ''}</time></li>`).join('') || '<li>暂无日志</li>';
+    }
+    async function loadStats() {
+      const stats = await fetch('/task/stats').then(res => res.json());
+      $('metrics').innerHTML = [['总任务数', stats.total], ['成功率', `${stats.successRate}%`], ['失败率', `${stats.failedRate}%`], ['平均耗时', ms(stats.avgDurationMs)], ['今日任务数', stats.today]].map(([label, value]) => `<div class="metric"><div class="label">${label}</div><div class="value">${value}</div></div>`).join('');
+      typeChart = typeChart || echarts.init($('typeChart'));
+      statusChart = statusChart || echarts.init($('statusChart'));
+      const names = Object.keys(stats.byType || {});
+      typeChart.setOption({ xAxis:{ data:names }, series:[{ type:'bar', data:names.map(name => stats.byType[name]) }] });
+      statusChart.setOption({ series:[{ type:'pie', data:[{ name:'成功', value:stats.success }, { name:'失败', value:stats.failed }, { name:'离线', value:stats.agentOffline }, { name:'执行中', value:stats.running }, { name:'排队', value:stats.queued }] }] });
+      $('agentRows').innerHTML = (stats.agents || []).map(agent => `<tr><td>${agent.agentId}</td><td>${esc(agent.machineName)}</td><td>${badge(agent.status)}</td><td>${time(agent.lastHeartbeat)}</td></tr>`).join('') || '<tr><td colspan="4">暂无 Agent</td></tr>';
+    }
+    function connectWs() {
+      const protocol = location.protocol === 'https:' ? 'wss' : 'ws';
+      const ws = new WebSocket(`${protocol}://${location.host}/ws`);
+      ws.onopen = () => $('socketState').textContent = '实时连接';
+      ws.onclose = () => { $('socketState').textContent = '连接断开'; setTimeout(connectWs, 1600); };
+      ws.onerror = () => $('socketState').textContent = '连接异常';
+      ws.onmessage = () => refreshAll();
+    }
+    async function refreshAll() { await loadTasks(); if ($('detail').classList.contains('active') && selectedTaskId) await loadDetail(selectedTaskId); if ($('dashboard').classList.contains('active')) await loadStats(); }
+    document.querySelectorAll('nav button').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
+    $('refreshBtn').addEventListener('click', refreshAll);
+    connectWs();
+    refreshAll();
+  </script>
+</body>
+</html>

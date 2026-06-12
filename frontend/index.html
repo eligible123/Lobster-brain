@@ -1,0 +1,122 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>移动端任务入口</title>
+  <style>
+    :root { --ink:#1d2433; --muted:#697386; --line:#dbe2ea; --bg:#f7f9fb; --panel:#fff; --blue:#2563eb; --green:#0f9f6e; --red:#dc2626; --amber:#b7791f; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif; color:var(--ink); background:linear-gradient(180deg,#eef5ff 0,var(--bg) 280px); min-height:100vh; }
+    .shell { width:min(100%,520px); margin:0 auto; padding:18px 16px 28px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 0 16px; }
+    h1 { margin:0; font-size:24px; line-height:1.2; letter-spacing:0; }
+    .pill { border:1px solid var(--line); border-radius:999px; padding:6px 10px; background:rgba(255,255,255,.72); color:var(--muted); font-size:12px; white-space:nowrap; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:8px; box-shadow:0 10px 28px rgba(30,48,84,.08); padding:14px; margin-bottom:14px; }
+    label { display:block; font-size:13px; color:var(--muted); margin-bottom:8px; }
+    textarea { width:100%; min-height:104px; resize:vertical; border:1px solid var(--line); border-radius:8px; padding:12px; font:inherit; line-height:1.5; outline:none; background:#fbfdff; }
+    textarea:focus { border-color:var(--blue); box-shadow:0 0 0 3px rgba(37,99,235,.12); }
+    button { border:0; border-radius:8px; min-height:44px; padding:0 14px; font:inherit; font-weight:700; cursor:pointer; }
+    .primary { width:100%; background:var(--blue); color:#fff; margin-top:12px; }
+    .primary:disabled { opacity:.56; cursor:not-allowed; }
+    .examples { display:grid; grid-template-columns:1fr; gap:8px; margin-top:12px; }
+    .examples button { background:#eef2f7; color:#243041; text-align:left; font-weight:600; }
+    .status-row { display:grid; grid-template-columns:92px 1fr; gap:8px; padding:8px 0; border-bottom:1px solid #eef2f7; align-items:start; word-break:break-word; }
+    .status-row:last-child { border-bottom:0; }
+    .key { color:var(--muted); font-size:13px; }
+    .value { font-size:14px; line-height:1.45; }
+    .badge { display:inline-flex; min-width:72px; justify-content:center; padding:4px 9px; border-radius:999px; font-weight:800; font-size:12px; background:#eef2f7; color:#334155; }
+    .CREATED,.QUEUED { background:#fff7ed; color:var(--amber); }
+    .RUNNING { background:#eff6ff; color:var(--blue); }
+    .SUCCESS { background:#ecfdf5; color:var(--green); }
+    .FAILED,.AGENT_OFFLINE { background:#fef2f2; color:var(--red); }
+    .logs { margin:0; padding:0; list-style:none; display:grid; gap:8px; }
+    .logs li { border-left:3px solid #9fb3c8; padding-left:10px; color:#364152; font-size:13px; line-height:1.45; }
+    .time { color:var(--muted); font-size:12px; margin-top:2px; }
+    .empty { color:var(--muted); font-size:13px; padding:8px 0; }
+    @media (min-width:460px) { .examples { grid-template-columns:1fr 1fr; } .examples button:first-child { grid-column:1 / -1; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header><h1>Windows 任务助手</h1><span class="pill" id="socketState">未连接</span></header>
+    <section class="panel">
+      <label for="taskText">请输入任务</label>
+      <textarea id="taskText" placeholder="帮我搜索最近热门电影">帮我搜索最近热门电影</textarea>
+      <button class="primary" id="submitBtn">开始执行</button>
+      <div class="examples">
+        <button data-text="帮我搜索最近热门电影">帮我搜索最近热门电影</button>
+        <button data-text="加入腾讯会议1234">加入腾讯会议1234</button>
+        <button data-text="创建一个腾讯会议">创建一个腾讯会议</button>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="status-row"><div class="key">任务ID</div><div class="value" id="taskId">-</div></div>
+      <div class="status-row"><div class="key">状态</div><div class="value"><span class="badge" id="status">待创建</span></div></div>
+      <div class="status-row"><div class="key">当前步骤</div><div class="value" id="currentStep">-</div></div>
+      <div class="status-row"><div class="key">开始时间</div><div class="value" id="startTime">-</div></div>
+      <div class="status-row"><div class="key">结束时间</div><div class="value" id="finishTime">-</div></div>
+      <div class="status-row"><div class="key">执行结果</div><div class="value" id="result">-</div></div>
+    </section>
+    <section class="panel"><label>执行链路</label><ul class="logs" id="logs"><li class="empty">暂无日志</li></ul></section>
+  </main>
+  <script>
+    const stateText = { CREATED:'待执行', QUEUED:'待执行', RUNNING:'执行中', SUCCESS:'成功', FAILED:'失败', AGENT_OFFLINE:'执行节点离线' };
+    const $ = id => document.getElementById(id);
+    let socket;
+    let currentTaskId = localStorage.getItem('lastTaskId') || '';
+    function formatTime(value) { return value ? new Date(value).toLocaleString() : '-'; }
+    function renderTask(task, logs) {
+      if (!task) return;
+      currentTaskId = task.taskId || task.id;
+      localStorage.setItem('lastTaskId', currentTaskId);
+      $('taskId').textContent = currentTaskId;
+      $('status').textContent = stateText[task.status] || task.status;
+      $('status').className = `badge ${task.status}`;
+      $('currentStep').textContent = task.currentStep || '-';
+      $('startTime').textContent = formatTime(task.startTime || task.createTime);
+      $('finishTime').textContent = formatTime(task.finishTime);
+      $('result').textContent = task.result ? JSON.stringify(task.result) : (task.errorCode || '-');
+      if (Array.isArray(logs)) renderLogs(logs);
+    }
+    function renderLogs(logs) {
+      $('logs').innerHTML = logs.length ? logs.map(log => `<li><strong>${log.event}</strong>：${log.detail || ''}<div class="time">${formatTime(log.createTime)}${log.errorCode ? ' · ' + log.errorCode : ''}</div></li>`).join('') : '<li class="empty">暂无日志</li>';
+    }
+    async function loadTask() {
+      if (!currentTaskId) return;
+      const res = await fetch(`/task/${encodeURIComponent(currentTaskId)}`);
+      if (!res.ok) return;
+      const data = await res.json();
+      renderTask(data.task, data.logs || []);
+    }
+    function connectWs() {
+      if (socket) socket.close();
+      const protocol = location.protocol === 'https:' ? 'wss' : 'ws';
+      const query = currentTaskId ? `?taskId=${encodeURIComponent(currentTaskId)}` : '';
+      socket = new WebSocket(`${protocol}://${location.host}/ws${query}`);
+      socket.onopen = () => $('socketState').textContent = '实时连接';
+      socket.onclose = () => { $('socketState').textContent = '连接断开'; setTimeout(connectWs, 1600); };
+      socket.onerror = () => $('socketState').textContent = '连接异常';
+      socket.onmessage = event => { const data = JSON.parse(event.data); if (data.type === 'task.update' && data.task) { renderTask(data.task); loadTask(); } };
+    }
+    async function createTask() {
+      const text = $('taskText').value.trim();
+      if (!text) return;
+      $('submitBtn').disabled = true;
+      try {
+        const res = await fetch('/task/create', { method:'POST', headers:{ 'Content-Type':'application/json' }, body:JSON.stringify({ text }) });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.message || data.error || '创建失败');
+        currentTaskId = data.taskId;
+        renderTask(data.task, []);
+        connectWs();
+        await loadTask();
+      } catch (error) { alert(error.message); } finally { $('submitBtn').disabled = false; }
+    }
+    document.querySelectorAll('[data-text]').forEach(btn => btn.addEventListener('click', () => $('taskText').value = btn.dataset.text));
+    $('submitBtn').addEventListener('click', createTask);
+    connectWs();
+    loadTask();
+  </script>
+</body>
+</html>

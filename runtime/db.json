@@ -1,0 +1,1435 @@
+{
+  "tasks": [
+    {
+      "id": "Tmq9j5fzf00016",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "SUCCESS",
+      "result": {
+        "meetingId": "demo-1781184319",
+        "status": "success"
+      },
+      "errorCode": null,
+      "currentStep": "已创建腾讯会议",
+      "createTime": "2026-06-11T13:25:13.131Z",
+      "queuedTime": "2026-06-11T13:25:13.131Z",
+      "startTime": "2026-06-11T13:25:14.476Z",
+      "finishTime": "2026-06-11T13:25:19.360Z",
+      "updateTime": "2026-06-11T13:25:19.360Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9j57lt00015",
+      "content": "加入腾讯会议1234",
+      "taskType": "JOIN_MEETING",
+      "taskName": "加入腾讯会议",
+      "params": {
+        "meetingId": "1234"
+      },
+      "intentConfidence": 0.98,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "meetingId": "1234",
+        "message": "已提交加入腾讯会议"
+      },
+      "errorCode": null,
+      "currentStep": "已提交加入腾讯会议",
+      "createTime": "2026-06-11T13:25:02.273Z",
+      "queuedTime": "2026-06-11T13:25:02.273Z",
+      "startTime": "2026-06-11T13:25:03.623Z",
+      "finishTime": "2026-06-11T13:25:08.450Z",
+      "updateTime": "2026-06-11T13:25:08.450Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9j4xyp00014",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影搜索结果",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影搜索结果",
+      "createTime": "2026-06-11T13:24:49.777Z",
+      "queuedTime": "2026-06-11T13:24:49.777Z",
+      "startTime": "2026-06-11T13:24:51.563Z",
+      "finishTime": "2026-06-11T13:24:51.609Z",
+      "updateTime": "2026-06-11T13:24:51.609Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9j49xb00013",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "SUCCESS",
+      "result": {
+        "meetingId": "demo-1781184265",
+        "status": "success"
+      },
+      "errorCode": null,
+      "currentStep": "已创建腾讯会议",
+      "createTime": "2026-06-11T13:24:18.623Z",
+      "queuedTime": "2026-06-11T13:24:18.623Z",
+      "startTime": "2026-06-11T13:24:20.570Z",
+      "finishTime": "2026-06-11T13:24:25.476Z",
+      "updateTime": "2026-06-11T13:24:25.476Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9j3v7j00012",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影搜索结果",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影搜索结果",
+      "createTime": "2026-06-11T13:23:59.551Z",
+      "queuedTime": "2026-06-11T13:23:59.551Z",
+      "startTime": "2026-06-11T13:24:00.471Z",
+      "finishTime": "2026-06-11T13:24:00.525Z",
+      "updateTime": "2026-06-11T13:24:00.525Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9j1q0300011",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "SUCCESS",
+      "result": {
+        "meetingId": "demo-1781184146",
+        "status": "success"
+      },
+      "errorCode": null,
+      "currentStep": "已创建腾讯会议",
+      "createTime": "2026-06-11T13:22:19.491Z",
+      "queuedTime": "2026-06-11T13:22:19.491Z",
+      "startTime": "2026-06-11T13:22:21.279Z",
+      "finishTime": "2026-06-11T13:22:26.200Z",
+      "updateTime": "2026-06-11T13:22:26.200Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9izqva00010",
+      "content": "加入腾讯会议1234",
+      "taskType": "JOIN_MEETING",
+      "taskName": "加入腾讯会议",
+      "params": {
+        "meetingId": "1234"
+      },
+      "intentConfidence": 0.98,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "meetingId": "1234",
+        "message": "已提交加入腾讯会议"
+      },
+      "errorCode": null,
+      "currentStep": "已提交加入腾讯会议",
+      "createTime": "2026-06-11T13:20:47.302Z",
+      "queuedTime": "2026-06-11T13:20:47.302Z",
+      "startTime": "2026-06-11T13:20:48.142Z",
+      "finishTime": "2026-06-11T13:20:53.088Z",
+      "updateTime": "2026-06-11T13:20:53.088Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9iytx200009",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影搜索结果",
+        "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影搜索结果",
+      "createTime": "2026-06-11T13:20:04.598Z",
+      "queuedTime": "2026-06-11T13:20:04.598Z",
+      "startTime": "2026-06-11T13:20:05.932Z",
+      "finishTime": "2026-06-11T13:20:06.039Z",
+      "updateTime": "2026-06-11T13:20:06.039Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9i0wg700008",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://www.bilibili.com"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影页面",
+        "url": "https://www.bilibili.com"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影页面",
+      "createTime": "2026-06-11T12:53:41.575Z",
+      "queuedTime": "2026-06-11T12:53:41.575Z",
+      "startTime": "2026-06-11T12:53:43.051Z",
+      "finishTime": "2026-06-11T12:53:43.115Z",
+      "updateTime": "2026-06-11T12:53:43.115Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9i0til00007",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "FAILED",
+      "result": null,
+      "errorCode": "APP_NOT_FOUND",
+      "currentStep": "腾讯会议未启动",
+      "createTime": "2026-06-11T12:53:37.773Z",
+      "queuedTime": "2026-06-11T12:53:37.773Z",
+      "startTime": "2026-06-11T12:53:39.025Z",
+      "finishTime": "2026-06-11T12:53:39.045Z",
+      "updateTime": "2026-06-11T12:53:39.045Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9i0rxp00006",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "FAILED",
+      "result": null,
+      "errorCode": "APP_NOT_FOUND",
+      "currentStep": "腾讯会议未启动",
+      "createTime": "2026-06-11T12:53:35.725Z",
+      "queuedTime": "2026-06-11T12:53:35.726Z",
+      "startTime": "2026-06-11T12:53:36.968Z",
+      "finishTime": "2026-06-11T12:53:37.006Z",
+      "updateTime": "2026-06-11T12:53:37.006Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9i0r5m00005",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "FAILED",
+      "result": null,
+      "errorCode": "APP_NOT_FOUND",
+      "currentStep": "腾讯会议未启动",
+      "createTime": "2026-06-11T12:53:34.714Z",
+      "queuedTime": "2026-06-11T12:53:34.714Z",
+      "startTime": "2026-06-11T12:53:34.942Z",
+      "finishTime": "2026-06-11T12:53:34.964Z",
+      "updateTime": "2026-06-11T12:53:34.964Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9i0d9800004",
+      "content": "创建一个腾讯会议",
+      "taskType": "CREATE_MEETING",
+      "taskName": "创建腾讯会议",
+      "params": {},
+      "intentConfidence": 0.96,
+      "status": "FAILED",
+      "result": null,
+      "errorCode": "APP_NOT_FOUND",
+      "currentStep": "腾讯会议未启动",
+      "createTime": "2026-06-11T12:53:16.700Z",
+      "queuedTime": "2026-06-11T12:53:16.700Z",
+      "startTime": "2026-06-11T12:53:16.830Z",
+      "finishTime": "2026-06-11T12:53:16.852Z",
+      "updateTime": "2026-06-11T12:53:16.852Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9hzuc000003",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://www.bilibili.com"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影页面",
+        "url": "https://www.bilibili.com"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影页面",
+      "createTime": "2026-06-11T12:52:52.176Z",
+      "queuedTime": "2026-06-11T12:52:52.176Z",
+      "startTime": "2026-06-11T12:52:52.726Z",
+      "finishTime": "2026-06-11T12:52:52.773Z",
+      "updateTime": "2026-06-11T12:52:52.773Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9hf13400002",
+      "content": "加入腾讯会议1234",
+      "taskType": "JOIN_MEETING",
+      "taskName": "加入腾讯会议",
+      "params": {
+        "meetingId": "1234"
+      },
+      "intentConfidence": 0.98,
+      "status": "FAILED",
+      "result": null,
+      "errorCode": "APP_NOT_FOUND",
+      "currentStep": "腾讯会议未启动",
+      "createTime": "2026-06-11T12:36:41.152Z",
+      "queuedTime": "2026-06-11T12:36:41.152Z",
+      "startTime": "2026-06-11T12:36:41.700Z",
+      "finishTime": "2026-06-11T12:36:41.766Z",
+      "updateTime": "2026-06-11T12:36:41.766Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    },
+    {
+      "id": "Tmq9he69b00001",
+      "content": "帮我搜索最近热门电影",
+      "taskType": "SEARCH_MOVIE",
+      "taskName": "搜索热门电影",
+      "params": {
+        "keyword": "热门电影",
+        "url": "https://www.bilibili.com"
+      },
+      "intentConfidence": 0.97,
+      "status": "SUCCESS",
+      "result": {
+        "status": "success",
+        "message": "已打开热门电影页面",
+        "url": "https://www.bilibili.com"
+      },
+      "errorCode": null,
+      "currentStep": "已打开热门电影页面",
+      "createTime": "2026-06-11T12:36:01.199Z",
+      "queuedTime": "2026-06-11T12:36:01.199Z",
+      "startTime": "2026-06-11T12:36:01.463Z",
+      "finishTime": "2026-06-11T12:36:01.558Z",
+      "updateTime": "2026-06-11T12:36:01.558Z",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)"
+    }
+  ],
+  "logs": [
+    {
+      "id": "Lmq9he69b00001",
+      "taskId": "Tmq9he69b00001",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:36:01.199Z"
+    },
+    {
+      "id": "Lmq9he69b00002",
+      "taskId": "Tmq9he69b00001",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:36:01.199Z"
+    },
+    {
+      "id": "Lmq9he69b00003",
+      "taskId": "Tmq9he69b00001",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:36:01.199Z"
+    },
+    {
+      "id": "Lmq9he6gn00004",
+      "taskId": "Tmq9he69b00001",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:01.463Z"
+    },
+    {
+      "id": "Lmq9he6gq00005",
+      "taskId": "Tmq9he69b00001",
+      "event": "OPEN_BROWSER",
+      "detail": "准备打开 https://www.bilibili.com",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:01.466Z"
+    },
+    {
+      "id": "Lmq9he6ja00006",
+      "taskId": "Tmq9he69b00001",
+      "event": "TASK_SUCCESS",
+      "detail": "搜索热门电影页面已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:01.558Z"
+    },
+    {
+      "id": "Lmq9hf13400007",
+      "taskId": "Tmq9hf13400002",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：加入腾讯会议1234",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:36:41.152Z"
+    },
+    {
+      "id": "Lmq9hf13400008",
+      "taskId": "Tmq9hf13400002",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 JOIN_MEETING，置信度 0.98",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:36:41.152Z"
+    },
+    {
+      "id": "Lmq9hf13400009",
+      "taskId": "Tmq9hf13400002",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:36:41.152Z"
+    },
+    {
+      "id": "Lmq9hf1id00010",
+      "taskId": "Tmq9hf13400002",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:41.701Z"
+    },
+    {
+      "id": "Lmq9hf1j500011",
+      "taskId": "Tmq9hf13400002",
+      "event": "START_TENCENT_MEETING",
+      "detail": "查找并启动腾讯会议客户端",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:41.729Z"
+    },
+    {
+      "id": "Lmq9hf1k600012",
+      "taskId": "Tmq9hf13400002",
+      "event": "APP_NOT_FOUND",
+      "detail": "未找到腾讯会议客户端或 wemeet:// 协议",
+      "status": "FAILED",
+      "errorCode": "APP_NOT_FOUND",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:36:41.766Z"
+    },
+    {
+      "id": "Lmq9hzuc000013",
+      "taskId": "Tmq9hzuc000003",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:52:52.176Z"
+    },
+    {
+      "id": "Lmq9hzuc000014",
+      "taskId": "Tmq9hzuc000003",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:52:52.176Z"
+    },
+    {
+      "id": "Lmq9hzuc000015",
+      "taskId": "Tmq9hzuc000003",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:52:52.176Z"
+    },
+    {
+      "id": "Lmq9hzura00016",
+      "taskId": "Tmq9hzuc000003",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:52:52.726Z"
+    },
+    {
+      "id": "Lmq9hzuri00017",
+      "taskId": "Tmq9hzuc000003",
+      "event": "OPEN_BROWSER",
+      "detail": "准备打开 https://www.bilibili.com",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:52:52.734Z"
+    },
+    {
+      "id": "Lmq9hzusl00018",
+      "taskId": "Tmq9hzuc000003",
+      "event": "TASK_SUCCESS",
+      "detail": "搜索热门电影页面已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:52:52.773Z"
+    },
+    {
+      "id": "Lmq9i0d9800019",
+      "taskId": "Tmq9i0d9800004",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:16.700Z"
+    },
+    {
+      "id": "Lmq9i0d9800020",
+      "taskId": "Tmq9i0d9800004",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:16.700Z"
+    },
+    {
+      "id": "Lmq9i0d9800021",
+      "taskId": "Tmq9i0d9800004",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:53:16.700Z"
+    },
+    {
+      "id": "Lmq9i0dcu00022",
+      "taskId": "Tmq9i0d9800004",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:16.830Z"
+    },
+    {
+      "id": "Lmq9i0dd200023",
+      "taskId": "Tmq9i0d9800004",
+      "event": "START_TENCENT_MEETING",
+      "detail": "查找并启动腾讯会议客户端",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:16.838Z"
+    },
+    {
+      "id": "Lmq9i0ddg00024",
+      "taskId": "Tmq9i0d9800004",
+      "event": "APP_NOT_FOUND",
+      "detail": "未找到腾讯会议客户端或 wemeet:// 协议",
+      "status": "FAILED",
+      "errorCode": "APP_NOT_FOUND",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:16.852Z"
+    },
+    {
+      "id": "Lmq9i0r5m00025",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:34.714Z"
+    },
+    {
+      "id": "Lmq9i0r5m00026",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:34.714Z"
+    },
+    {
+      "id": "Lmq9i0r5m00027",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:53:34.714Z"
+    },
+    {
+      "id": "Lmq9i0rby00028",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:34.942Z"
+    },
+    {
+      "id": "Lmq9i0rc100029",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "START_TENCENT_MEETING",
+      "detail": "查找并启动腾讯会议客户端",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:34.945Z"
+    },
+    {
+      "id": "Lmq9i0rck00030",
+      "taskId": "Tmq9i0r5m00005",
+      "event": "APP_NOT_FOUND",
+      "detail": "未找到腾讯会议客户端或 wemeet:// 协议",
+      "status": "FAILED",
+      "errorCode": "APP_NOT_FOUND",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:34.964Z"
+    },
+    {
+      "id": "Lmq9i0rxq00031",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:35.726Z"
+    },
+    {
+      "id": "Lmq9i0rxq00032",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:35.726Z"
+    },
+    {
+      "id": "Lmq9i0rxq00033",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:53:35.726Z"
+    },
+    {
+      "id": "Lmq9i0sw800034",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:36.968Z"
+    },
+    {
+      "id": "Lmq9i0sww00035",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "START_TENCENT_MEETING",
+      "detail": "查找并启动腾讯会议客户端",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:36.992Z"
+    },
+    {
+      "id": "Lmq9i0sxa00036",
+      "taskId": "Tmq9i0rxp00006",
+      "event": "APP_NOT_FOUND",
+      "detail": "未找到腾讯会议客户端或 wemeet:// 协议",
+      "status": "FAILED",
+      "errorCode": "APP_NOT_FOUND",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:37.006Z"
+    },
+    {
+      "id": "Lmq9i0til00037",
+      "taskId": "Tmq9i0til00007",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:37.773Z"
+    },
+    {
+      "id": "Lmq9i0til00038",
+      "taskId": "Tmq9i0til00007",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:37.773Z"
+    },
+    {
+      "id": "Lmq9i0til00039",
+      "taskId": "Tmq9i0til00007",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:53:37.773Z"
+    },
+    {
+      "id": "Lmq9i0uhd00040",
+      "taskId": "Tmq9i0til00007",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:39.025Z"
+    },
+    {
+      "id": "Lmq9i0uhi00041",
+      "taskId": "Tmq9i0til00007",
+      "event": "START_TENCENT_MEETING",
+      "detail": "查找并启动腾讯会议客户端",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:39.030Z"
+    },
+    {
+      "id": "Lmq9i0uhx00042",
+      "taskId": "Tmq9i0til00007",
+      "event": "APP_NOT_FOUND",
+      "detail": "未找到腾讯会议客户端或 wemeet:// 协议",
+      "status": "FAILED",
+      "errorCode": "APP_NOT_FOUND",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:39.045Z"
+    },
+    {
+      "id": "Lmq9i0wg700043",
+      "taskId": "Tmq9i0wg700008",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:41.575Z"
+    },
+    {
+      "id": "Lmq9i0wg700044",
+      "taskId": "Tmq9i0wg700008",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T12:53:41.575Z"
+    },
+    {
+      "id": "Lmq9i0wg700045",
+      "taskId": "Tmq9i0wg700008",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T12:53:41.575Z"
+    },
+    {
+      "id": "Lmq9i0xl700046",
+      "taskId": "Tmq9i0wg700008",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-843357",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:43.051Z"
+    },
+    {
+      "id": "Lmq9i0xla00047",
+      "taskId": "Tmq9i0wg700008",
+      "event": "OPEN_BROWSER",
+      "detail": "准备打开 https://www.bilibili.com",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:43.054Z"
+    },
+    {
+      "id": "Lmq9i0xmz00048",
+      "taskId": "Tmq9i0wg700008",
+      "event": "TASK_SUCCESS",
+      "detail": "搜索热门电影页面已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T12:53:43.115Z"
+    },
+    {
+      "id": "Lmq9iytx200049",
+      "taskId": "Tmq9iytx200009",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:20:04.598Z"
+    },
+    {
+      "id": "Lmq9iytx200050",
+      "taskId": "Tmq9iytx200009",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:20:04.598Z"
+    },
+    {
+      "id": "Lmq9iytx200051",
+      "taskId": "Tmq9iytx200009",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:20:04.598Z"
+    },
+    {
+      "id": "Lmq9iyuy400052",
+      "taskId": "Tmq9iytx200009",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:05.932Z"
+    },
+    {
+      "id": "Lmq9iyuyy00053",
+      "taskId": "Tmq9iytx200009",
+      "event": "OPEN_BROWSER_SEARCH",
+      "detail": "准备打开搜索结果页 https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:05.962Z"
+    },
+    {
+      "id": "Lmq9iyv1300054",
+      "taskId": "Tmq9iytx200009",
+      "event": "TASK_SUCCESS",
+      "detail": "热门电影搜索结果页已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:06.039Z"
+    },
+    {
+      "id": "Lmq9izqva00055",
+      "taskId": "Tmq9izqva00010",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：加入腾讯会议1234",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:20:47.302Z"
+    },
+    {
+      "id": "Lmq9izqva00056",
+      "taskId": "Tmq9izqva00010",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 JOIN_MEETING，置信度 0.98",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:20:47.302Z"
+    },
+    {
+      "id": "Lmq9izqva00057",
+      "taskId": "Tmq9izqva00010",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:20:47.302Z"
+    },
+    {
+      "id": "Lmq9izrim00058",
+      "taskId": "Tmq9izqva00010",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:48.142Z"
+    },
+    {
+      "id": "Lmq9izrje00059",
+      "taskId": "Tmq9izqva00010",
+      "event": "START_TENCENT_MEETING",
+      "detail": "检测运行中的 wemeetapp 并唤起主窗口",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:48.170Z"
+    },
+    {
+      "id": "Lmq9izs5h00060",
+      "taskId": "Tmq9izqva00010",
+      "event": "FIND_JOIN_BUTTON",
+      "detail": "腾讯会议已就绪：running-window 腾讯会议",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:48.965Z"
+    },
+    {
+      "id": "Lmq9izs5x00061",
+      "taskId": "Tmq9izqva00010",
+      "event": "UIA_FALLBACK",
+      "detail": "uiautomation 未安装",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:48.981Z"
+    },
+    {
+      "id": "Lmq9izvc000062",
+      "taskId": "Tmq9izqva00010",
+      "event": "TASK_SUCCESS",
+      "detail": "已通过键鼠自动化输入会议号并点击加入会议",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:20:53.088Z"
+    },
+    {
+      "id": "Lmq9j1q0300063",
+      "taskId": "Tmq9j1q0300011",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:22:19.491Z"
+    },
+    {
+      "id": "Lmq9j1q0300064",
+      "taskId": "Tmq9j1q0300011",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:22:19.491Z"
+    },
+    {
+      "id": "Lmq9j1q0300065",
+      "taskId": "Tmq9j1q0300011",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:22:19.491Z"
+    },
+    {
+      "id": "Lmq9j1rdr00066",
+      "taskId": "Tmq9j1q0300011",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:22:21.279Z"
+    },
+    {
+      "id": "Lmq9j1rdy00067",
+      "taskId": "Tmq9j1q0300011",
+      "event": "START_TENCENT_MEETING",
+      "detail": "检测运行中的 wemeetapp 并唤起主窗口",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:22:21.286Z"
+    },
+    {
+      "id": "Lmq9j1s0g00068",
+      "taskId": "Tmq9j1q0300011",
+      "event": "CLICK_QUICK_MEETING",
+      "detail": "腾讯会议已就绪：running-window 腾讯会议",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:22:22.096Z"
+    },
+    {
+      "id": "Lmq9j1s0h00069",
+      "taskId": "Tmq9j1q0300011",
+      "event": "UIA_FALLBACK",
+      "detail": "uiautomation 未安装",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:22:22.097Z"
+    },
+    {
+      "id": "Lmq9j1v6g00070",
+      "taskId": "Tmq9j1q0300011",
+      "event": "TASK_SUCCESS",
+      "detail": "已通过键鼠自动化点击快速会议",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:22:26.200Z"
+    },
+    {
+      "id": "Lmq9j3v7j00071",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:23:59.551Z"
+    },
+    {
+      "id": "Lmq9j3v7j00072",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:23:59.551Z"
+    },
+    {
+      "id": "Lmq9j3v7j00073",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:23:59.551Z"
+    },
+    {
+      "id": "Lmq9j3vx300074",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:00.471Z"
+    },
+    {
+      "id": "Lmq9j3vxe00075",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "OPEN_BROWSER_SEARCH",
+      "detail": "准备打开搜索结果页 https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:00.482Z"
+    },
+    {
+      "id": "Lmq9j3vym00076",
+      "taskId": "Tmq9j3v7j00012",
+      "event": "TASK_SUCCESS",
+      "detail": "热门电影搜索结果页已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:00.526Z"
+    },
+    {
+      "id": "Lmq9j49xb00077",
+      "taskId": "Tmq9j49xb00013",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:24:18.623Z"
+    },
+    {
+      "id": "Lmq9j49xb00078",
+      "taskId": "Tmq9j49xb00013",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:24:18.623Z"
+    },
+    {
+      "id": "Lmq9j49xb00079",
+      "taskId": "Tmq9j49xb00013",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:24:18.623Z"
+    },
+    {
+      "id": "Lmq9j4bfe00080",
+      "taskId": "Tmq9j49xb00013",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:20.570Z"
+    },
+    {
+      "id": "Lmq9j4bfn00081",
+      "taskId": "Tmq9j49xb00013",
+      "event": "START_TENCENT_MEETING",
+      "detail": "检测运行中的 wemeetapp 并唤起主窗口",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:20.579Z"
+    },
+    {
+      "id": "Lmq9j4c2400082",
+      "taskId": "Tmq9j49xb00013",
+      "event": "CLICK_QUICK_MEETING",
+      "detail": "腾讯会议已就绪：running-window 腾讯会议",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:21.388Z"
+    },
+    {
+      "id": "Lmq9j4c2500083",
+      "taskId": "Tmq9j49xb00013",
+      "event": "UIA_FALLBACK",
+      "detail": "uiautomation 未安装",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:21.389Z"
+    },
+    {
+      "id": "Lmq9j4f7o00084",
+      "taskId": "Tmq9j49xb00013",
+      "event": "TASK_SUCCESS",
+      "detail": "已通过键鼠自动化点击快速会议",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:25.476Z"
+    },
+    {
+      "id": "Lmq9j4xyp00085",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：帮我搜索最近热门电影",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:24:49.777Z"
+    },
+    {
+      "id": "Lmq9j4xyp00086",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 SEARCH_MOVIE，置信度 0.97",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:24:49.777Z"
+    },
+    {
+      "id": "Lmq9j4xyp00087",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:24:49.777Z"
+    },
+    {
+      "id": "Lmq9j4zcb00088",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:51.563Z"
+    },
+    {
+      "id": "Lmq9j4zci00089",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "OPEN_BROWSER_SEARCH",
+      "detail": "准备打开搜索结果页 https://search.bilibili.com/all?keyword=%E7%83%AD%E9%97%A8%E7%94%B5%E5%BD%B1",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:51.570Z"
+    },
+    {
+      "id": "Lmq9j4zdl00090",
+      "taskId": "Tmq9j4xyp00014",
+      "event": "TASK_SUCCESS",
+      "detail": "热门电影搜索结果页已打开",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:24:51.609Z"
+    },
+    {
+      "id": "Lmq9j57lt00091",
+      "taskId": "Tmq9j57lt00015",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：加入腾讯会议1234",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:25:02.273Z"
+    },
+    {
+      "id": "Lmq9j57lt00092",
+      "taskId": "Tmq9j57lt00015",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 JOIN_MEETING，置信度 0.98",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:25:02.273Z"
+    },
+    {
+      "id": "Lmq9j57lt00093",
+      "taskId": "Tmq9j57lt00015",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:25:02.273Z"
+    },
+    {
+      "id": "Lmq9j58nb00094",
+      "taskId": "Tmq9j57lt00015",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:03.623Z"
+    },
+    {
+      "id": "Lmq9j58ni00095",
+      "taskId": "Tmq9j57lt00015",
+      "event": "START_TENCENT_MEETING",
+      "detail": "检测运行中的 wemeetapp 并唤起主窗口",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:03.630Z"
+    },
+    {
+      "id": "Lmq9j59a100096",
+      "taskId": "Tmq9j57lt00015",
+      "event": "FIND_JOIN_BUTTON",
+      "detail": "腾讯会议已就绪：running-window 腾讯会议",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:04.441Z"
+    },
+    {
+      "id": "Lmq9j59a300097",
+      "taskId": "Tmq9j57lt00015",
+      "event": "UIA_FALLBACK",
+      "detail": "uiautomation 未安装",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:04.443Z"
+    },
+    {
+      "id": "Lmq9j5cde00098",
+      "taskId": "Tmq9j57lt00015",
+      "event": "TASK_SUCCESS",
+      "detail": "已通过键鼠自动化输入会议号并点击加入会议",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:08.450Z"
+    },
+    {
+      "id": "Lmq9j5fzf00099",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "TASK_CREATED",
+      "detail": "收到自然语言任务：创建一个腾讯会议",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:25:13.131Z"
+    },
+    {
+      "id": "Lmq9j5fzf00100",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "INTENT_ROUTED",
+      "detail": "识别为 CREATE_MEETING，置信度 0.96",
+      "status": "CREATED",
+      "createTime": "2026-06-11T13:25:13.131Z"
+    },
+    {
+      "id": "Lmq9j5fzf00101",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "TASK_QUEUED",
+      "detail": "任务进入待执行队列",
+      "status": "QUEUED",
+      "agentId": null,
+      "machineName": null,
+      "createTime": "2026-06-11T13:25:13.131Z"
+    },
+    {
+      "id": "Lmq9j5h0s00102",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "TASK_DISPATCHED",
+      "detail": "任务派发给 windows-agent-DESKTOP-D6LS472-61650a",
+      "status": "RUNNING",
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:14.476Z"
+    },
+    {
+      "id": "Lmq9j5h1000103",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "START_TENCENT_MEETING",
+      "detail": "检测运行中的 wemeetapp 并唤起主窗口",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:14.484Z"
+    },
+    {
+      "id": "Lmq9j5hn100104",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "CLICK_QUICK_MEETING",
+      "detail": "腾讯会议已就绪：running-window 腾讯会议",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:15.277Z"
+    },
+    {
+      "id": "Lmq9j5hn300105",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "UIA_FALLBACK",
+      "detail": "uiautomation 未安装",
+      "status": "RUNNING",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:15.279Z"
+    },
+    {
+      "id": "Lmq9j5ksg00106",
+      "taskId": "Tmq9j5fzf00016",
+      "event": "TASK_SUCCESS",
+      "detail": "已通过键鼠自动化点击快速会议",
+      "status": "SUCCESS",
+      "errorCode": null,
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "createTime": "2026-06-11T13:25:19.360Z"
+    }
+  ],
+  "agents": {
+    "windows-agent-DESKTOP-D6LS472-843357": {
+      "agentId": "windows-agent-DESKTOP-D6LS472-843357",
+      "firstSeen": "2026-06-11T12:35:27.335Z",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "status": "OFFLINE",
+      "lastHeartbeat": "2026-06-11T13:17:16.963Z",
+      "offlineTime": "2026-06-11T13:18:59.243Z"
+    },
+    "windows-agent-DESKTOP-D6LS472-61650a": {
+      "agentId": "windows-agent-DESKTOP-D6LS472-61650a",
+      "firstSeen": "2026-06-11T13:18:57.716Z",
+      "machineName": "DESKTOP-D6LS472 (Windows-11-10.0.26200-SP0)",
+      "status": "OFFLINE",
+      "lastHeartbeat": "2026-06-11T13:27:41.825Z",
+      "offlineTime": "2026-06-11T13:27:53.307Z"
+    }
+  },
+  "counters": {
+    "task": 16,
+    "log": 106
+  }
+}
